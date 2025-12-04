@@ -5,5 +5,4 @@ class AssetConstants {
   static String waveLineImage = 'assets/images/wave_line_image.png';
   static String unverifiedBadge = "assets/images/Unverified.png";
   static String verifiedBadge = "assets/images/VarifyBadge.png";
-  static String test = "test.png";
 }
